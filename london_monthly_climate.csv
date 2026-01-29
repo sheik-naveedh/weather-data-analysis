@@ -1,0 +1,13 @@
+city,month,avg_min_temp_c,abs_max_temp_c,avg_daily_rainfall_mm
+london,January,2.3,9.29678,1.91
+london,February,3.1,11.4369,1.82
+london,March,4.1,13.4285,1.45
+london,April,5.7,18.2361,1.4
+london,May,8.5,20.4382,1.72
+london,June,11.7,24.23925,2.19
+london,July,14.1,26.7258,1.94
+london,August,14.3,25.9989,2.11
+london,September,12.1,23.0384,1.64
+london,October,9.7,17.4242,2.32
+london,November,6.2,12.935,2.22
+london,December,4.1,12.1184,2.09

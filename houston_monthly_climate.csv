@@ -1,0 +1,13 @@
+city,month,avg_min_temp_c,abs_max_temp_c,avg_daily_rainfall_mm
+houston,January,8.2,19.8199,3.62
+houston,February,10.2,22.8505,2.56
+houston,March,13.8,25.6226,3.08
+houston,April,17.0,28.4445,3.74
+houston,May,21.2,33.7301,4.66
+houston,June,24.4,36.7833,4.14
+houston,July,25.2,38.0919,3.49
+houston,August,25.6,40.1177,4.55
+houston,September,23.4,36.9546,4.52
+houston,October,18.8,30.756666,3.59
+houston,November,13.6,25.1003,3.75
+houston,December,10.6,23.8925,3.42

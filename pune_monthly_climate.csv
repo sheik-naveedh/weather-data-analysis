@@ -1,0 +1,13 @@
+city,month,avg_min_temp_c,abs_max_temp_c,avg_daily_rainfall_mm
+pune,January,17.4,31.4855,0.08
+pune,February,19.0,34.5274,0.08
+pune,March,21.6,37.093,0.17
+pune,April,23.6,40.2011,0.25
+pune,May,24.0,37.7559,1.06
+pune,June,23.3,33.2789,9.99
+pune,July,22.3,27.824,19.98
+pune,August,21.6,27.7489,13.44
+pune,September,21.0,28.9983,10.83
+pune,October,20.9,32.2355,5.07
+pune,November,19.0,31.0972,1.4
+pune,December,17.3,30.8296,0.18

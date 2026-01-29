@@ -1,0 +1,13 @@
+city,month,avg_min_temp_c,abs_max_temp_c,avg_daily_rainfall_mm
+chennai,January,23.6,28.7591,0.69
+chennai,February,23.7,30.2256,0.29
+chennai,March,25.4,32.5613,0.37
+chennai,April,27.7,34.67,0.28
+chennai,May,29.4,35.3323,1.79
+chennai,June,29.1,35.7167,2.47
+chennai,July,28.2,33.6365,3.29
+chennai,August,27.7,33.1871,4.44
+chennai,September,27.4,32.9342,3.98
+chennai,October,26.7,31.4538,6.03
+chennai,November,25.4,29.0264,12.21
+chennai,December,24.2,28.572,5.9
